@@ -32,4 +32,3 @@ UBUNTU_CODENAME=focal
 
   ```
 
-e2e-tests
