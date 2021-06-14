@@ -2,7 +2,7 @@ E2E test-cases for lvm-localpv are maintained in `openebs/lvm-localpv` github re
 
 ### Automated test cases into e2e-pipelines
 
-We use Gitlab as a CI/CD tool with lvm-localpv e2e. To see the CI/E2E summary of the gitlab pipelines in CI/E2E dashboard [[click here]](https://openebs.ci) and switch to `Openebs/LVM-LocalPV` tab under `Storage Engines`.
+We use Gitlab as a CI/CD tool with lvm-localpv e2e. To see the CI/E2E summary of the gitlab pipelines in CI/E2E dashboard [[click here]](https://openebs.ci) and switch to `Local PV LVM` tab under `Storage Engines`.
 
 To check gitlab pipeline scripts,which are basically a wrapper bash scripts over ansible-playbook test-cases, click [[here]](https://github.com/mayadata-io/e2e-nativek8s/tree/lvm-localpv).
 
