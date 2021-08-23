@@ -1,4 +1,5 @@
-For LVM thick volume:
+_**### For LVM thick volume:**_
+
 ```
 =====================
   FIO bench Summary
@@ -18,7 +19,7 @@ Random Write (16 jobs): IOPS: 3466 / BW: 13.6MiB/s
 ```
 ######################################################################################
 
-**### # For LVM thin volume:**
+_**### # For LVM thin volume:**_
 
 ```
 =====================
