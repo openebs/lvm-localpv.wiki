@@ -10,14 +10,13 @@ Random Write (8 jobs): IOPS: 3128 / BW: 12.2MiB/s
 Random Write (16 jobs): IOPS: 2909 / BW: 11.4MiB/s
 
 =====================
-= FIO bench Summary =
-= ioengine=libaio =
+  FIO bench Summary 
+  ioengine=libaio 
 =====================
 Random Write (4 jobs): IOPS: 3191 / BW: 12.5MiB/s
 Random Write (8 jobs): IOPS: 3044 / BW: 11.9MiB/s
 Random Write (16 jobs): IOPS: 3466 / BW: 13.6MiB/s
 ```
-######################################################################################
 
 _**For LVM thin volume:**_
 
@@ -31,8 +30,8 @@ Random Write (8 jobs): IOPS: 2622 / BW: 10.2MiB/s
 Random Write (16 jobs): IOPS: 2507 / BW: 9.79MiB/s
 
 =====================
-= FIO bench Summary =
-= ioengine=libaio =
+  FIO bench Summary 
+  ioengine=libaio 
 =====================
 Random Write (4 jobs): IOPS: 2718 / BW: 10.6MiB/s
 Random Write (8 jobs): IOPS: 2945 / BW: 11.5MiB/s
